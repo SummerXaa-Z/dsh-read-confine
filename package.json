@@ -1,0 +1,41 @@
+{
+  "name": "dsh-read-confine",
+  "version": "0.1.0",
+  "description": "Read confinement for DeepSeek Harness: seatbelt read deny + fs read fence, closing the reads-always-pass gap",
+  "type": "module",
+  "license": "MIT",
+  "keywords": [
+    "deepseek-harness",
+    "dsh",
+    "dsh-plugin",
+    "sandbox",
+    "seatbelt",
+    "security",
+    "macos"
+  ],
+  "engines": {
+    "node": "^22.19 || >=24"
+  },
+  "os": [
+    "darwin"
+  ],
+  "files": [
+    "lib",
+    "README.md",
+    "LICENSE"
+  ],
+  "exports": {
+    ".": {
+      "default": "./lib/sandbox.js"
+    },
+    "./fs": {
+      "default": "./lib/fs.js"
+    }
+  },
+  "peerDependencies": {
+    "@deepseek-ai/cordis": "*",
+    "@deepseek-ai/dsh-sandbox": "*",
+    "@deepseek-ai/dsh-fs": "*",
+    "@deepseek-ai/dsh-fs-sandbox": "*"
+  }
+}
